@@ -40,6 +40,9 @@ build/Release
 # Dependency directories
 node_modules/
 jspm_packages/
+client/node_modules
+server/node_modules
+assets/
 
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
