@@ -101,4 +101,3 @@ curl http://localhost:8080/trigger-download/restaurant_123
     ```
 
 4.  Check the **`server/uploads`** directory. You should now see the newly downloaded file (e.g., `restaurant_123_1678886400000_file.txt`).
-```
